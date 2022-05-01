@@ -5,7 +5,7 @@ T-DataBasesApi is a libray to manage database in your spigot plugin.<br/>
 The libray works 1.8.8 to 1.18.2.<br/>
 The libray supporting to SQL databases MySql and Sqlite (Supporting to more databases comming soon).
 
-## [Features](https://github.com/timsixth/T-DataBasesAPI/wiki/Featurs)
+## [Features](https://github.com/timsixth/T-DataBasesAPI/wiki/Features)
 1. The plugin connect to database which you type in config.yml.
 You don't have to configure database connection. 
 2. Sync executing query.
