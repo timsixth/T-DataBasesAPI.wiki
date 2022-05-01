@@ -21,3 +21,18 @@ public class YourMainClass extends JavaPlugin{
 //Use Dependency Injection to get api which you registered in Main class
 ISQLDataBase currectSqlDataBase = main.getDataBaseApi().getCurrentSqlDataBase(); //The method return sql database which is currently used. 
 ```
+## How check which database is typed in config.yml?
+```java
+//Use Dependency Injection to get api which you registered in Main class
+IConfigFile config = main.getConfig();
+DataBaseType dataBaseType = config.getDataBaseType(); //The method return type of database which is typed in config.yml
+``` 
+## Which methods has the MySql class and how do these methods work ? 
+```java
+  openConnection() //Opens a connection to mysql database
+  getConnection()  //Get the connection of mysql database
+  query() //Execute synchronize query.
+  getAsyncQuery() //The method is not avaiable is this version, but thanks to this method you can execute query async
+  //You have four methods to use (insert,update,select,delete)
+  getTableCreator() //The method is not avaiable is this version, but due to this method you can create table,methods which are   
+``` 
