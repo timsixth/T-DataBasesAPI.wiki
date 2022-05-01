@@ -16,12 +16,12 @@ public class YourMainClass extends JavaPlugin{
    }
 }
 ```
-## How get currently using sql database?
+## How to get currently used sql database?
 ```java
 //Use Dependency Injection to get api which you registered in Main class
 ISQLDataBase currectSqlDataBase = main.getDataBaseApi().getCurrentSqlDataBase(); //The method return sql database which is currently used. 
 ```
-## How check which database is typed in config.yml?
+## How to check which database is typed in config.yml?
 ```java
 //Use Dependency Injection to get api which you registered in Main class
 IConfigFile config = main.getConfig();
@@ -34,5 +34,6 @@ DataBaseType dataBaseType = config.getDataBaseType(); //The method return type o
   query() //Execute synchronize query.
   getAsyncQuery() //The method is not avaiable is this version, but thanks to this method you can execute query async
   //You have four methods to use (insert,update,select,delete)
-  getTableCreator() //The method is not avaiable is this version, but due to this method you can create table,methods which are   
+  getTableCreator() //The method is not avaiable is this version, but due to this method you can create table by the use of methods which are in ITable 
+  //interface    
 ``` 
