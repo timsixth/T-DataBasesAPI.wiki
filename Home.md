@@ -43,3 +43,14 @@ allprojects {
 	implementation 'com.github.timsixth:T-DataBasesAPI:v1.0'
 }
 ```
+## Configuration 
+
+config.yml
+```yml
+hostname: 'localhost'
+username: 'root'
+password: ''
+database: 'servertestowy'
+port: 3306
+type: MYSQL
+```
