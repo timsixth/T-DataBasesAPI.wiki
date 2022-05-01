@@ -1,5 +1,3 @@
-# Featurs
-
 ## Getting started
 ```java
 package pl.timsixth.test;
