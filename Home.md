@@ -45,7 +45,7 @@ allprojects {
 ```
 ## Configuration 
 
-config.yml
+config.yml<br/>
 Note: Type must be write in uppercase e.g. SQLITE,MYSQL
 ```yml
 hostname: 'localhost'
