@@ -16,4 +16,8 @@ public class YourMainClass extends JavaPlugin{
    }
 }
 ```
-
+## How get currently using sql database?
+```java
+//Use Dependency Injection to get api which you registered in Main class
+ISQLDataBase currectSqlDataBase = main.getDataBaseApi().getCurrentSqlDataBase(); //The method return sql database which is currently used. 
+```
