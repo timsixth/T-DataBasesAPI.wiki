@@ -9,9 +9,9 @@ The libray supporting SQL databases MySql and Sqlite (Supporting more databases 
 1. The plugin connects to database which you type in config.yml.
 You don't have to configure database connection. 
 2. Sync executing query.
-3. Async executing query.
+3. Async executing query. (Comming soon)
 4. Manage the connection to database like close, open, get.
-5. Table creator. You don't have to write sql code which creates e.g. MySql table. 
+5. Table creator. You don't have to write sql code which creates e.g. MySql table. (Comming soon)
 
 ## Adding Dependency
 
