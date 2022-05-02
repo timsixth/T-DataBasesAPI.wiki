@@ -37,3 +37,14 @@ DataBaseType dataBaseType = config.getDataBaseType(); //The method return type o
   getTableCreator() //The method is not avaiable is this version, but due to this method you can create table by the use of methods which are in ITable 
   //interface    
 ``` 
+## How to create table by the use of methods which is avaiable in ITable interface?
+This feature comming soon. 
+```java
+  currectSqlDataBase.getTableCreator()
+  .createColumn("id", DataType.INT, 11, false) 
+  .createColumn("username", DataType.VARCHAR, 30, false)
+  .createColumn("password", DataType.VARCHAR, 60, false)
+  .autoIncrement("id",true)
+  .primaryKey("id",true)
+  .create("users"); 
+```
