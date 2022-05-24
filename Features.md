@@ -32,18 +32,16 @@ DataBaseType dataBaseType = config.getDataBaseType(); //The method return type o
   openConnection() //Opens a connection to mysql database
   getConnection()  //Get the connection of mysql database
   query() //Execute synchronize query.
-  getAsyncQuery() //The method is not avaiable is this version, but thanks to this method you can execute query async
-  getTableCreator() //The method is not avaiable is this version, but due to this method you can create table by the use of methods which are in ITable 
-  //interface    
+  getAsyncQuery() //Thanks to this method you can execute query async
+  getTableCreator() //Due to this method you can create table by the use of methods which are in ITable interface   
 ``` 
 ## How to create table by the use of methods which is avaiable in ITable interface?
-This feature comming soon.<br/>
-More description when this feature will avaiable. 
 ```java
   currectSqlDataBase.getTableCreator()
   .createColumn("id", DataType.INT, 11, false) 
   .createColumn("username", DataType.VARCHAR, 30, false)
   .createColumn("password", DataType.VARCHAR, 60, false)
+  .defaultValue("username","TestUserName")
   .autoIncrement("id",true)
   .primaryKey("id",true)
   .create("users"); 
