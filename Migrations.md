@@ -1,5 +1,3 @@
-# Migrations - how it works?
-
 ### Getting started
 ```java
 package pl.timsixth.test;
