@@ -28,7 +28,7 @@ Maven
 <dependency>
   <groupId>com.github.timsixth</groupId>
   <artifactId>T-DataBasesAPI</artifactId>
-  <version>v1.3.2</version>
+  <version>Tag</version>
 </dependency>
 ```
 
@@ -40,7 +40,7 @@ allprojects {
 	}
 }
   dependencies {
-	implementation 'com.github.timsixth:T-DataBasesAPI:v1.3.2'
+	implementation 'com.github.timsixth:T-DataBasesAPI:Tag'
 }
 ```
 ## Configuration 
