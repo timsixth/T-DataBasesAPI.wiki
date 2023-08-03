@@ -1,6 +1,7 @@
 # What is QueryBuilder ?
 QueryBuilder is a system which generates queries automatically.
 
+## How to use QueryBuilder ?
 ```java
    QueryBuilder queryBuilder = new QueryBuilder(); //create QueryBuilder instance
 
