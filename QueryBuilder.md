@@ -1,7 +1,7 @@
 # What is QueryBuilder ?
 QueryBuilder is a system which generates queries automatically.
 
-`java
+```java
    QueryBuilder queryBuilder = new QueryBuilder(); //create QueryBuilder instance
 
    String select = queryBuilder.select("users", "username", "password").build();
@@ -47,4 +47,4 @@ QueryBuilder is a system which generates queries automatically.
          .where("uuid = '" + uuid + "' AND group = '" + group + "'")
          .build();
    //this method generates: UPDATE users SET username = 'test' WHERE uuid = '4af94c03-9cbd-49f4-a77e-421a2c146160' AND group = 'Admin'
-`   
+``` 
