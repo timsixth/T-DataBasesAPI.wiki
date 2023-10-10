@@ -37,12 +37,17 @@ DataBaseType dataBaseType = config.getDataBaseType(); //The method return type o
 ``` 
 ## How to create table by the use of methods which is avaiable in ITable interface?
 ```java
-  currectSqlDataBase.getTableCreator()
-  .createColumn("id", DataType.INT, 11, false) 
-  .createColumn("username", DataType.VARCHAR, 30, false)
-  .createColumn("password", DataType.VARCHAR, 60, false)
-  .defaultValue("username","TestUserName")
-  .autoIncrement("id",true)
-  .primaryKey("id",true)
-  .create("users"); 
+mysql.getTableCreator()
+  .id()
+  .createColumn("name", new VarcharDataType(20), false) //create column with varchar data type
+  .defaultValue("name", "test12") //set default value
+  .createColumn("date1", DataTypes.DATE, false) //create column with date data type
+  .defaultValue("date1", "2020-10-09")
+  .createColumn("datetime1", DataTypes.DATETIME, false) //create column with datetime data type
+  .defaultValue("datetime1", "2020-11-01 20:10")
+  .createColumn("boolean1", DataTypes.BOOLEAN, false) //create column with boolean data type
+  .defaultValue("boolean1", true)
+  .createColumn("double1", DataTypes.DOUBLE, false) //create column with double data type
+  .defaultValue("double1", 20.3)
+  .createTable("test2");
 ```
