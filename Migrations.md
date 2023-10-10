@@ -36,12 +36,10 @@ public class CreateUsersTableMigration implements ICreationMigration {
     @Override
     public void up() throws SQLException {
         currentDatabase.getTableCreator()
-                .createColumn("id", DataType.INT, 11, false)
-                .primaryKey("id", true)
-                .autoIncrement("id", true)
-                .createColumn("name", DataType.VARCHAR, 40, true)
+                .id()
+                .createColumn("name", new VarcharDataType(40), true)
                 .defaultValue("name", "test")
-                .create("users_test");
+                .createTable("users_test");
     }
 
     @Override
